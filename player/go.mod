@@ -18,7 +18,7 @@ require (
 	github.com/thesyncim/gopus v0.2.11 // indirect
 	github.com/thesyncim/govpx v0.5.2 // indirect
 	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 )
 
 replace github.com/thesyncim/goav => ../
