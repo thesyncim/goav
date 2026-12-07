@@ -3,8 +3,8 @@ module github.com/thesyncim/goav/rtpav
 go 1.27.4
 
 require (
-	github.com/pion/rtcp v1.2.19
-	github.com/pion/rtp v1.10.5
+	github.com/pion/rtcp v1.2.20
+	github.com/pion/rtp v1.10.6
 	github.com/thesyncim/goav v0.2.3-0.20261127194215-bce3f85b9498
 	github.com/thesyncim/goav1 v0.2.6
 )
