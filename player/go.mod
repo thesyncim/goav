@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/ebitengine/oto/v3 v3.5.1
 	github.com/ebitengine/purego v0.11.3
-	github.com/hajimehoshi/ebiten/v2 v2.10.6
+	github.com/hajimehoshi/ebiten/v2 v2.10.7
 	github.com/thesyncim/goav v0.2.3-0.20261127194215-bce3f85b9498
 )
 
@@ -18,7 +18,7 @@ require (
 	github.com/thesyncim/gopus v0.2.11 // indirect
 	github.com/thesyncim/govpx v0.5.2 // indirect
 	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
 
 replace github.com/thesyncim/goav => ../
